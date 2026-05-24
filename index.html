@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Метаданные -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Заголовок вкладки -->
+    <title>AШ Portfolio</title>
+    
+    <!-- Подключение шрифта Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Подключение скриптов -->
+    <script src="script.js" defer></script>
+
+    <!-- Подключение 3D  -->   
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+
+
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">AШ</a>
+                <ul class="menu">
+                    <li><a href="#resume">Резюме</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#footer">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- клякса -->
+  <div class="global-blob">
+    <svg viewBox="0 0 600 800" preserveAspectRatio="none">
+      <path d="M600,0 
+               C500,150 650,250 450,400 
+               C250,550 350,750 150,800 
+               L600,800 
+               Z"/>
+    </svg>
+  </div>
+
+
+    <!-- Главная секция -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-wrapper"> 
+
+                <div class="left-side">
+                    <h1>UI/UX Designer & <span> Frontend Developer</h1>
+                    <p>  От идеи до кода: создаю интерфейсы,<br>
+                        которые работают,<br>а не просто выглядят красиво</p>
+                    <a href="#portfolio" class="cta-button">Портфолио</a>
+                </div>
+
+                <div class="right-side">
+                    
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Резюме -->
+    <section id="resume" class="resume-section">
+        <div class="container">
+
+            <!-- Левая часть (Текст) -->
+             <div class="resume-text">
+                <h2>Резюме</h2>
+                <p>
+                Занималась дизайном на фрилансе: <br>работала с прототипами,
+                визуальными решениями<br> и простыми интерфейсами. 
+                <br>Получила опыт взаимодействия с клиентами и&nbsp;понимание задач бизнеса.
+                </p>
+                
+                <p>
+                Сейчас развиваюсь в UI/UX и фронтенде: <br>изучаю, как интерфейсы
+                работают в реальности,<br> а не только выглядят. 
+                <br>Интересуюсь логикой продуктов и поведением пользователей.
+                </p>
+
+                <h3>Подход к работе</h3>
+                <ul>
+                    <li>Внимательно отношусь к&nbsp;деталям и&nbsp;визуальной части</li>
+                    <li>Стараюсь делать интерфейсы понятными и&nbsp;аккуратными</li>
+                    <li>Быстро учусь и углубляюсь в&nbsp;новые инструменты</li>
+                    <li>Открыта к обратной связи и&nbsp;доработкам</li>
+                    <li>Ответственно подхожу к&nbsp;задачам и срокам</li>
+                </ul>
+             </div>
+
+             <!-- Правая часть (Пузыри) -->
+            <div class="skills-bubbles">
+                <div class="bubble" data-tooltip="Figma — UI design, wireframes, prototypes">Fg</div>
+                <div class="bubble" data-tooltip="Blender — 3D visuals and illustrations">Blender</div>
+                <div class="bubble" data-tooltip="Illustrator — Vector graphics and icons">AI</div>
+                <div class="bubble" data-tooltip="UI — Layouts, hierarchy, components">UI</div>
+                <div class="bubble" data-tooltip="Frontend — HTML/CSS, adaptive layouts">FE</div>
+                <div class="bubble" data-tooltip="UX — Research, flows, hypotheses">UX</div>
+            </div>
+        </div>
+    </section>
+
+<section id="portfolio" class="portfolio">
+    <div class="container">
+
+        <div class="portfolio-text">
+            <h2>Портфолио</h2>
+        </div>
+
+        <!-- карусель -->
+
+        <div class="carousel">
+            <button class="arrow arrow-left"></button>
+            
+            <div class="carousel-track">
+
+            <div class="card active" data-card="1">
+                
+                <span class="card-label">
+                    Кейс 1
+                </span>
+
+                <h3 class="card-title">
+                    landing page
+                </h3>
+
+                <div class="card-actions">
+                    <a href="./projects/landing-understanding/index.html" class="btn-primary">
+                    Посмотреть
+                    </a>
+
+                    <button class="open-case-modal btn-secondary" data-case="understanding">
+                    UX Case Study
+                    </button>
+                </div>    
+            </div>
+
+            <div class="card right" data-card="2">
+                <span class="card-label">Кейс 2</span>
+                <h3 class="card-title">Fintech</h3>
+                <div class="card-actions">
+
+                    <button class="open-case-modal btn-secondary" data-case="fintech">
+                    Посмотреть
+                    </button>
+                    
+                    
+                    <a href="https://www.figma.com/design/ilp4FF4b9XXo13rZ2v57wu/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE?node-id=268-27&t=2YXlxqAj4ob21jjF-1" 
+                    target="_blank" class="btn-primary">
+                    Figma
+                    </a>
+                </div>
+            </div>
+
+            <div class="card left" data-card="3">
+                <span class="card-label">Кейс 3</span>
+                <h3 class="card-title">E-commerce</h3>
+                <div class="card-actions">
+                    <button class="open-case-modal btn-secondary" data-case="ecommerce">
+                    Посмотреть
+                    </button>
+
+                    <a href="https://www.figma.com/design/ilp4FF4b9XXo13rZ2v57wu/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE?node-id=268-27&t=2YXlxqAj4ob21jjF-1" 
+                    target="_blank" class="btn-primary">
+                    Figma
+                    </a>
+
+                </div>
+            </div>
+
+            </div>
+
+            <button class="arrow arrow-right"></button>
+        </div>  
+    </div>
+</section>
+
+
+    <!-- Модальное окно -->
+<div class="modal">
+  <div class="modal-content">
+    <span class="close"></span>
+
+    <div class="case-scroll">
+
+
+        <div class="case-content" id="case-understanding">
+            <img src="./assets/image/case-understanding.svg" alt="UX Case Study" class="case-img">
+            <a href="./projects/landing-understanding/index.html" class="case-btn case-btn--view">
+            Посмотреть лендинг
+            </a>
+        </div>
+
+        <div class="case-content" id="case-fintech">
+            <img src="./assets/image/case-fintech.svg" alt="Fintech Case Study" class="case-img">
+        </div>
+
+        <div class="case-content" id="case-ecommerce">
+            <img src="./assets/image/case-e-commerce.svg" alt="Fintech Case Study" class="case-img">
+        </div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container footer-content">
+            
+        
+            <div class="footer-qr">
+                <img src="qr-code.png" alt="QR код" class="qr">
+            </div>                
+
+
+            <div class="footer-info">
+                <h3>Александра Шварц</h3>
+                <p>UI/UX дизайнер</p>
+                <p>Telegram: @Schwartz1715</p>
+                <p>Email: ale-sementina@yandex.ru</p>
+            </div>
+
+
+            <div class="footer-right">
+                <model-viewer 
+                    id="frog"
+                    src="Frog3.glb"
+
+                    disable-zoom
+                    disable-pan
+                    camera-controls
+                    interaction-prompt="none"
+
+
+                    environment-image="neutral"
+                    exposure="1.4"
+                    shadow-intensity="1.2"
+                    shadow-softness="1"
+
+                    style="width: 100%; height: 400px; background: transparent;"
+                >
+                </model-viewer>
+
+                <div class="frog-click-area"></div>
+                <div class="frog-bubbles"></div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+
+</html>
